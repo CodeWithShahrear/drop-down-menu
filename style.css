@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+    color: #fff;
+}
+a:hover{
+    color:#ef4a23 ;
+}
+ol{
+    list-style: none ;
+}
+img{
+    max-width: 100%;
+}
+body{
+    font-family: the 'Times New Roman', Times, serif;
+    background-color: #ddd;
+}
+/**nav menu**/
+
+nav{
+    text-align: center;
+    background-color: #fff;
+}
+
+/**headar top**/
+.header{
+    background-color: #081621;
+}
+.header-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0 ;
+    max-width: 1290px;
+    margin: auto;
+}
+.box1 .img{
+    height: 52px;
+    width: auto;
+    
+}
+  .box2{
+    border: 2px solid #ddd;
+    background-color: #fff;
+    padding-right: 10px;
+    border-radius: 10px;
+}
+input{
+    border: none;
+    width: 400px;
+    height: 30px;
+    border-radius: 10px;
+    padding: 0 10px;
+}
+input:focus{
+    outline: none;
+}
+
+.box2 input:focus{
+    /* border: 2px solid #ddd !important; */
+}
+.box{
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+.gift-box{
+    color: #ef4a23;
+    font-size: 22px;
+}
+.box h5 {
+    font-weight: normal;
+    font-size: 16px;
+}
+.box p {
+    font-size: 11px;
+}
+
+.gift-text {
+    text-align: left;
+    margin-left: 12px;
+}
+
+button{
+    background: linear-gradient(45deg,#00237e,#3749bb,#0bc1e9,#3749bb,#00237e);
+    background-size: 400% 400%;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: .50s;
+    color: #fff;
+}
+button:hover{
+        background: linear-gradient(45deg,#00237e,#3749bb,#0bc1e9,#3749bb,#00237e);
+        transform: scale(1.1);
+
+
+}
+/* main-mneu */
+
+.main-menu{
+    max-width: 1290px;
+    margin: auto;
+}
+ul li {
+    display: inline-block;
+}
+
+ul li a {
+    display: inline-block;
+    color: #222;
+    font-weight: 600;
+    padding: 6px;
+    font-size: 14px;
+    line-height: 30px;
+    border-bottom: 2px solid transparent;
+    transition: .20s;
+
+}
+nav ul li:hover> a{
+    color: #ef4a23;
+    /* border-bottom: 2px solid #ef4a23; */
+}
+
+
+/* Submenu */
+
+nav ul li .submenu{
+    position: absolute;
+    background-color: white;
+    width:200px;
+    text-align: left;
+    border: 1px solid #ddd;
+    border-top: 4px solid #ef4a23;
+    opacity: 0;
+    visibility: hidden;
+    transition: 0.5s;
+    margin-top: 50px;
+}
+nav ul li:hover> .submenu{
+    opacity: 1;
+    visibility: visible;
+    margin-top: 0;
+}
+nav ul li .submenu li:hover{
+    background-color: #ef4a23;
+    color: white;
+    text-decoration: none;
+}
+nav ul li .submenu li:hover> a{
+    color: white;
+}
+
+nav ul li .submenu li{
+    display: block;
+}
+nav ul li .submenu li a{
+    padding: 5px 10px;
+}
+
+nav ul li .submenu li .submenu{
+    top: 0;
+    left: 100%;
+}
+nav ul li .submenu li:nth-child(n+3){
+    /* top: 0;
+    right: 100%; */
+}
+
+/**mega-menu**/
+.mega-menu{
+    display: flex;
+    position: absolute;
+    background-color: white;
+    text-align: left;
+    border: 1px solid #ddd;
+    border-top: 4px solid #ef4a23;
+    opacity: 0;
+    visibility: hidden;
+    margin-top: 50px;
+    transition: 0.5s;
+}
+.img-m{
+    width: 350px;
+}
+
+.mega-menu .m1 li{
+    border-right: 1px solid #ddd;
+    padding: 0 50px 0 10px;
+    display: block;
+}
+
+ nav ul li:hover .mega-menu{
+    visibility: visible;
+    opacity: 1;
+    margin-top: 0px;
+}
+
+nav ul li .mega-menu li:hover{
+    background-color: #ef4a23;
+    color: white;
+}
+nav ul li .mega-menu li:hover> a{
+    color: white;
+} 
+
+/**Hero Section**/
+
+.hero-section{
+    max-width: 1290px;
+    margin: auto;
+    padding: 30px 0;
+}
+
+.hero-img{
+    width: 72%;
+    float: left;
+    box-shadow: -2px 2px #ddd;
+}
+.hero-text{
+    width: 28%;
+    float: right;
+    padding-left: 20px;
+
+}
+
+.form{
+    padding: 25px;
+    background-color: #ffe8a1;
+    text-align: center;
+    margin-bottom: 13px;
+}
+
+.form p{
+    color: #666666;
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+.form-s{
+    margin-bottom: 20px;
+    background-color: #fff;
+}
+.form-s input{
+    width: 250px;
+    padding: 0 10px;
+    border: none;
+}
+.form-s input:focus{
+    outline: none;
+}
+
+.submit-button{
+    display: block;
+    width: 100%;
+    margin: auto;
+}
